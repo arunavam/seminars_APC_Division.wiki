@@ -1,8 +1,12 @@
 # Welcome to the wiki for seminars at the APC Division!
 
+## Title and abstract of the seminars 
+
+* 2020-08-11: Pasquale Serpico [Cosmic microwave background bounds on primordial black holes](https://github.com/arunavam/seminars_APCdivision/wiki/Cosmic-microwave-background-bounds-on-primordial-black-holes)
+
 ## Schedule of Seminars with The List of Speakers
 
-|    Dates   |    Name    |   Affiliation   |   Title   |
+|    Dates   |    Name    |   Affiliation   |   Topic   |
 | --------------- | --------------- | --------------- | --------------- |
 | 2020-07-28 | Hugh Lippincott | UC Santa Barbara, USA | LZ Expt. |
 | 2020-08-04 | Jacques Pienaar | Univ of Chicago, USA | XENON 1 T |
@@ -15,7 +19,3 @@
 | 2020-10-07 | Payel Mukhopadhyay | Stanford Univ. | Neutrinos |
 | 2020-10-15 | Badri Krishnan | MPI, Hannover | TBA |
 | 2020-11-10 | Martin Hendry | Univ. of Glasgow | TBA |
-
-## Title and abstract of the seminars 
-
-* 2020-08-11: Pasquale Serpico [Cosmic microwave background bounds on primordial black holes](https://github.com/arunavam/seminars_APCdivision/wiki/Cosmic-microwave-background-bounds-on-primordial-black-holes)
