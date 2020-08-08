@@ -18,7 +18,7 @@
 
 ## Title and abstract of the seminars 
 
-* 2020-07-28: Hugh Lippincott: [Searching for dark matter with LZ (and maybe adding hydrogen)](TBC)
+* 2020-07-28: Hugh Lippincott: [Searching for dark matter with LZ (and maybe adding hydrogen)](https://github.com/arunavam/seminars_APCdivision/wiki/Searching-for-dark-matter-with-LZ-(and-maybe-adding-hydrogen))
 
 * 2020-08-04: Jacques Pienaar: [Investigating the XENON1T excess](https://github.com/arunavam/seminars_APCdivision/wiki/Investigating-the-XENON1T-excess)
 
