@@ -1,6 +1,7 @@
 # Welcome to the wiki for seminars at the APC Division!
 
-![APC Division](https://user-images.githubusercontent.com/21688407/89711797-21070f80-d9aa-11ea-8be0-9c1ded276cc9.jpg)
+![APC Division](https://user-images.githubusercontent.com/21688407/89711905-da65e500-d9aa-11ea-9f57-90bd06c0eb28.jpg) 
+
 
 ## Schedule of Seminars with The List of Speakers
 
