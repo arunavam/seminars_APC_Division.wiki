@@ -1,5 +1,6 @@
 # Welcome to the wiki for seminars at the APC Division!
 
+![APC Division](https://github.com/RWTH-EBC/AixLib/issues/976)
 
 ## Schedule of Seminars with The List of Speakers
 
