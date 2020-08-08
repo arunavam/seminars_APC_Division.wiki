@@ -2,7 +2,7 @@
 
 ## Schedule of Seminars with The List of Speakers
 
-|    Dates   |    Name    |   Affiliation   |   Topics   |
+|    Dates   |    Name    |   Affiliation   |   Title   |
 | --------------- | --------------- | --------------- | --------------- |
 | 2020-07-28 | Hugh Lippincott | UC Santa Barbara, USA | LZ Expt. |
 | 2020-08-04 | Jacques Pienaar | Univ of Chicago, USA | XENON 1 T |
@@ -16,4 +16,6 @@
 | 2020-10-15 | Badri Krishnan | MPI, Hannover | TBA |
 | 2020-11-10 | Martin Hendry | Univ. of Glasgow | TBA |
 
+## Title and abstract of the seminars 
 
+* 2020-08-11: Cosmic microwave background bounds on primordial black holes (abstract)[]
