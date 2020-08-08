@@ -2,7 +2,7 @@
 
 ## Schedule of seminars 
 
-| Column 1 Header | Column 2 Header | Column 3 Header | Column 4 Header |
+|    Dates   |    Name    |   Affiliation   |   Topics   |
 | --------------- | --------------- | --------------- | --------------- |
 | Row 1 Column 1 | Row 1 Column 2 | Row 1 Column 3 | Row 1 Column 4 |
 | Row 2 Column 1 | Row 2 Column 2 | Row 2 Column 3 | Row 2 Column 4 |
