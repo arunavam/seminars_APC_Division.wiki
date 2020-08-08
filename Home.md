@@ -1,5 +1,13 @@
 # Welcome to the wiki for seminars at the APC Division!
 
+## Schedule of seminars 
+
+| Column 1 Header | Column 2 Header | Column 3 Header | Column 4 Header |
+| --------------- | --------------- | --------------- | --------------- |
+| Row 1 Column 1 | Row 1 Column 2 | Row 1 Column 3 | Row 1 Column 4 |
+| Row 2 Column 1 | Row 2 Column 2 | Row 2 Column 3 | Row 2 Column 4 |
+| Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 | Row 3 Column 4 |
+
 ## List of Speakers in APC Division
 =========================== ============================
 
