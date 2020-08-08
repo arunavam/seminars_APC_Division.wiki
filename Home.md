@@ -1,5 +1,6 @@
 # Welcome to the wiki for seminars at the APC Division!
 
+
 ## Schedule of Seminars with The List of Speakers
 
 |    Dates   |    Name    |   Affiliation   |   Topic   |
@@ -18,8 +19,8 @@
 
 ## Title and abstract of the seminars 
 
-* 2020-07-28: Hugh Lippincott: [Searching for dark matter with LZ (and maybe adding hydrogen)](https://github.com/arunavam/seminars_APCdivision/wiki/Searching-for-dark-matter-with-LZ-(and-maybe-adding-hydrogen))
+1. 2020-07-28: Hugh Lippincott: [Searching for dark matter with LZ (and maybe adding hydrogen)](https://github.com/arunavam/seminars_APCdivision/wiki/Searching-for-dark-matter-with-LZ-(and-maybe-adding-hydrogen))
 
-* 2020-08-04: Jacques Pienaar: [Investigating the XENON1T excess](https://github.com/arunavam/seminars_APCdivision/wiki/Investigating-the-XENON1T-excess)
+2. 2020-08-04: Jacques Pienaar: [Investigating the XENON1T excess](https://github.com/arunavam/seminars_APCdivision/wiki/Investigating-the-XENON1T-excess)
 
-* 2020-08-11: Pasquale Serpico: [Cosmic microwave background bounds on primordial black holes](https://github.com/arunavam/seminars_APCdivision/wiki/Cosmic-microwave-background-bounds-on-primordial-black-holes)
+3. 2020-08-11: Pasquale Serpico: [Cosmic microwave background bounds on primordial black holes](https://github.com/arunavam/seminars_APCdivision/wiki/Cosmic-microwave-background-bounds-on-primordial-black-holes)
