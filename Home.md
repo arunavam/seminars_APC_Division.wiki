@@ -18,4 +18,6 @@
 
 ## Title and abstract of the seminars 
 
+* 2020-08-14: Jacques Pienaar [TBC](TBC)
+
 * 2020-08-11: Pasquale Serpico [Cosmic microwave background bounds on primordial black holes](https://github.com/arunavam/seminars_APCdivision/wiki/Cosmic-microwave-background-bounds-on-primordial-black-holes)
