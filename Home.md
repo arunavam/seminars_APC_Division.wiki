@@ -18,6 +18,8 @@
 
 ## Title and abstract of the seminars 
 
+* 2020-07-28: Hugh Lippincott: [Searching for dark matter with LZ (and maybe adding hydrogen)](TBC)
+
 * 2020-08-04: Jacques Pienaar: [Investigating the XENON1T excess](https://github.com/arunavam/seminars_APCdivision/wiki/Investigating-the-XENON1T-excess)
 
 * 2020-08-11: Pasquale Serpico: [Cosmic microwave background bounds on primordial black holes](https://github.com/arunavam/seminars_APCdivision/wiki/Cosmic-microwave-background-bounds-on-primordial-black-holes)
