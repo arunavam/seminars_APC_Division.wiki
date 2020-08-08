@@ -1,6 +1,6 @@
 # Welcome to the wiki for seminars at the APC Division!
 
-## Schedule of seminars 
+## Schedule of Seminars with The List of Speakers
 
 |    Dates   |    Name    |   Affiliation   |   Topics   |
 | --------------- | --------------- | --------------- | --------------- |
