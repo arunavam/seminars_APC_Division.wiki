@@ -6,7 +6,7 @@
 | --------------- | --------------- | --------------- | --------------- |
 | 2020-07-28 | Hugh Lippincott | UC Santa Barbara, USA | LZ Expt. |
 | 2020-08-04 | Jacques Pienaar | Univ of Chicago, USA | XENON 1 T |
-| Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 | Row 3 Column 4 |
+| 2020-08-11 | Pasquale Serpico | Annecy, France | Primordial Black Holes |
 
 ## List of Speakers in APC Division
 =========================== ============================
