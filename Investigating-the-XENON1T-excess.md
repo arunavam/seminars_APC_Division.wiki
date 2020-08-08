@@ -1,6 +1,6 @@
 ## Jacques Pienaar
 
-Abstract: 
+## Abstract: 
 
 XENON1T, the world’s leading direct detection experiment for WIMP dark
 matter, traditionally searches for interaction with xenon nuclei as
