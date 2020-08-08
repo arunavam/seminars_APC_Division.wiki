@@ -10,6 +10,10 @@
 | 2020-08-25 | Subinoy Das | IIA | TBA |
 | 2020-09-08 | Bhargav Vaidya | IIT Indore | MHD in AGN jets |
 | 2020-09-15 | Sudip Bhattacharyya | TIFR | Continuous GWs from pulsar |
+| 2020-09-22 | Matthias Hanauske | Frankfurt Univ. | Imprint of quark matter in GWs |
+| 2020-09-29 | Tomislav Terzic | Univ of Rijeka, Croatia | Lorentz Invariance Violation |
+| 2020-10-07 | Payel Mukhopadhyay | Stanford Univ. | Neutrinos |
+
 
 ## List of Speakers in APC Division
 =========================== ============================
