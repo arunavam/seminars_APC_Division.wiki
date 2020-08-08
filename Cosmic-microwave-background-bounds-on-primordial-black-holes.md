@@ -1,4 +1,3 @@
-# Cosmic microwave background bounds on primordial black holes 
 ## Pasquale Serpico
 
 Abstract: 
