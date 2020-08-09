@@ -2,7 +2,7 @@
 
 ![APC Division](https://user-images.githubusercontent.com/21688407/89711905-da65e500-d9aa-11ea-9f57-90bd06c0eb28.jpg) 
 
-## Date/Time: 
+## Day/Time: 
 
 Our usual time to hold this weekly seminar/colloquium is on ****Tuesday, at 3:30 PM IST (10 AM UTC/11 AM BST/12 noon CEST)****. However, we try to keep the time slot somewhat flexible to accommodate constraints from speakers from different time-zones. 
 
