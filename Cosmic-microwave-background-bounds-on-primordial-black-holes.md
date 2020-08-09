@@ -1,5 +1,7 @@
 ## Prof. Pasquale Serpico (LAPTh, CNRS, Annecy, France)
 
+### Date/Time: 11th August (Tuesday), 2020, 3:30 pm IST (12 noon CEST)
+
 ## Abstract: 
 
 After briefly reviewing the effects through which primordial black holes
