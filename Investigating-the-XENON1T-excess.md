@@ -1,4 +1,6 @@
-## Jacques Pienaar
+## Dr. Jacques Pienaar (University of Chicago, Kavli Institute for Cosmological Physics, USA.)
+
+### Date/Time : 4th August (Tuesday), 2020, 4:30 pm IST 
 
 ## Abstract: 
 
