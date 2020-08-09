@@ -1,4 +1,6 @@
-## Hugh Lippincott
+## Prof. Hugh Lippincott (UC Santa Barbara, California)
+
+### Date/Time: 28th July (Tuesday), 2020, 9:30 am IST 
 
 ## Abstract 
 
