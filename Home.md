@@ -29,6 +29,10 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 | 2020-10-15 | Badri Krishnan | MPI, Hannover | TBA |
 | 2020-11-10 | Martin Hendry | Univ. of Glasgow | TBA |
 
+## A list of potential speakers for upcoming events with tentative timings 
+
+1. Reinhard Prix, AEI Hannover, broad topic: Continuous gravitational waves, possible fall 2020. 
+
 ## Title and abstract of the seminars 
 
 1. 2020-07-28: Hugh Lippincott: [Searching for dark matter with LZ (and maybe adding hydrogen)](https://github.com/arunavam/seminars_APCdivision/wiki/Searching-for-dark-matter-with-LZ-(and-maybe-adding-hydrogen))
