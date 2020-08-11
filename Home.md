@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-08-11: Pasquale Serpico: [Cosmic microwave background bounds on primordial black holes](https://github.com/arunavam/seminars_APCdivision/wiki/Cosmic-microwave-background-bounds-on-primordial-black-holes)
+### 2020-08-25: Subinoy Das: [To be announced ...]()
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
