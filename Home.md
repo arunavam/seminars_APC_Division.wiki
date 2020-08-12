@@ -9,7 +9,7 @@
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
 
-Our usual time to hold this weekly seminar/colloquium is on ****Tuesday, at 3:30 PM IST (10 AM UTC/11 AM BST/12 noon CEST)****. However, we try to keep the time slot somewhat flexible to accommodate constraints from speakers from different time-zones. 
+Our usual time to hold this weekly seminar/colloquium is on ****Tuesday, in the afternoon in Indian Standard Time (around noon in GMT)****. However, we try to keep the time slot somewhat flexible to accommodate constraints from speakers from different time-zones. 
 
 You can access here [a time converter](https://www.thetimezoneconverter.com) for other time-zones world-wide. 
 
