@@ -20,7 +20,7 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 | 2020-07-28 | Hugh Lippincott | UC Santa Barbara, USA | LZ Expt. |
 | 2020-08-04 | Jacques Pienaar | Univ of Chicago, USA | XENON 1 T |
 | 2020-08-11 | Pasquale Serpico | Annecy, France | Primordial Black Holes |
-| 2020-08-25 | Subinoy Das | IIA | TBA |
+| 2020-08-25 | Subinoy Das | IIA | Hubble anomaly |
 | 2020-09-08 | Bhargav Vaidya | IIT Indore | MHD in AGN jets |
 | 2020-09-15 | Sudip Bhattacharyya | TIFR | Continuous GWs from pulsar |
 | 2020-09-22 | Matthias Hanauske | Frankfurt Univ. | Imprint of quark matter in GWs |
