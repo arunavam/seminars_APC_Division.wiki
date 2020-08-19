@@ -15,7 +15,6 @@ relying on unresolved systematics have not been found, theorists have
 been exploring explanations for these anomalies that modify the
 cosmological model, altering early-universe-based predictions for these
 parameters.
-
 I will discus two scenarios where nw physics at CMB scale through  dark
 matter decay or neutrino driven phase transition  play a crucial role to
 resolve this anomaly.
