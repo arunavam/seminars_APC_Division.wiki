@@ -44,4 +44,4 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 4. 2020-08-25: Subinoy Das on [Cosmological Hubble anomaly and its possible connection to dark
 matter or neutrino physics](https://github.com/arunavam/seminars_APCdivision/wiki/Cosmological-Hubble-anomaly-and-its-possible-connection-to-dark-matter-or-neutrino-physics)
 
-5. 2020-08-25: Bhargav Vaidya [AGN Jets : An Ideal platform to study Multi Messenger Astronomy.](https://github.com/arunavam/seminars_APC_Division/wiki/AGN-Jets-:-An-Ideal-platform-to-study-Multi-Messenger-Astronomy.)
+5. 2020-08-25: Bhargav Vaidya on [AGN Jets : An Ideal platform to study Multi Messenger Astronomy.](https://github.com/arunavam/seminars_APC_Division/wiki/AGN-Jets-:-An-Ideal-platform-to-study-Multi-Messenger-Astronomy.)
