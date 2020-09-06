@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-08-25: [Cosmological Hubble anomaly and its possible connection to dark matter or neutrino physics](https://github.com/arunavam/seminars_APCdivision/wiki/Cosmological-Hubble-anomaly-and-its-possible-connection-to-dark-matter-or-neutrino-physics) by Prof. Subinoy Das (IIA, Bangalore)
+### 2020-08-25: [AGN Jets : An Ideal platform to study Multi Messenger Astronomy.](https://github.com/arunavam/seminars_APC_Division/wiki/AGN-Jets-:-An-Ideal-platform-to-study-Multi-Messenger-Astronomy.) by Bhargav Vaidya (IIT, Indore)
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
