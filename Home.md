@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-09-08: [AGN Jets : An Ideal platform to study Multi Messenger Astronomy.](https://github.com/arunavam/seminars_APC_Division/wiki/AGN-Jets-:-An-Ideal-platform-to-study-Multi-Messenger-Astronomy.) by Bhargav Vaidya (IIT, Indore)
+### 2020-09-08: [AGN Jets : An Ideal platform to study Multi Messenger Astronomy.](https://github.com/arunavam/seminars_APC_Division/wiki/AGN-Jets-:-An-Ideal-platform-to-study-Multi-Messenger-Astronomy.) by Prof. Bhargav Vaidya (IIT, Indore)
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
