@@ -35,11 +35,13 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 
 ## Title and abstract of the seminars 
 
-1. 2020-07-28: Hugh Lippincott: [Searching for dark matter with LZ (and maybe adding hydrogen)](https://github.com/arunavam/seminars_APCdivision/wiki/Searching-for-dark-matter-with-LZ-(and-maybe-adding-hydrogen))
+1. 2020-07-28: Hugh Lippincott on [Searching for dark matter with LZ (and maybe adding hydrogen)](https://github.com/arunavam/seminars_APCdivision/wiki/Searching-for-dark-matter-with-LZ-(and-maybe-adding-hydrogen))
 
-2. 2020-08-04: Jacques Pienaar: [Investigating the XENON1T excess](https://github.com/arunavam/seminars_APCdivision/wiki/Investigating-the-XENON1T-excess)
+2. 2020-08-04: Jacques Pienaar on [Investigating the XENON1T excess](https://github.com/arunavam/seminars_APCdivision/wiki/Investigating-the-XENON1T-excess)
 
-3. 2020-08-11: Pasquale Serpico: [Cosmic microwave background bounds on primordial black holes](https://github.com/arunavam/seminars_APCdivision/wiki/Cosmic-microwave-background-bounds-on-primordial-black-holes)
+3. 2020-08-11: Pasquale Serpico on [Cosmic microwave background bounds on primordial black holes](https://github.com/arunavam/seminars_APCdivision/wiki/Cosmic-microwave-background-bounds-on-primordial-black-holes)
 
-4. 2020-08-25: Subinoy Das: [Cosmological Hubble anomaly and its possible connection to dark
+4. 2020-08-25: Subinoy Das on [Cosmological Hubble anomaly and its possible connection to dark
 matter or neutrino physics](https://github.com/arunavam/seminars_APCdivision/wiki/Cosmological-Hubble-anomaly-and-its-possible-connection-to-dark-matter-or-neutrino-physics)
+
+5. 2020-08-25: Bhargav Vaidya [AGN Jets : An Ideal platform to study Multi Messenger Astronomy.](https://github.com/arunavam/seminars_APC_Division/wiki/AGN-Jets-:-An-Ideal-platform-to-study-Multi-Messenger-Astronomy.)
