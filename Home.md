@@ -46,4 +46,4 @@ matter or neutrino physics](https://github.com/arunavam/seminars_APCdivision/wik
 
 5. 2020-09-08: Bhargav Vaidya on [AGN Jets : An Ideal platform to study Multi Messenger Astronomy.](https://github.com/arunavam/seminars_APC_Division/wiki/AGN-Jets-:-An-Ideal-platform-to-study-Multi-Messenger-Astronomy.)
 
-6. 2020-09-15: Sudip Bhattacharyya on [The permanent ellipticity of a millisecond pulsar]()
+6. 2020-09-15: Sudip Bhattacharyya on [The permanent ellipticity of a millisecond pulsar](https://github.com/arunavam/seminars_APC_Division/wiki/The-permanent-ellipticity-of-a-millisecond-pulsar)
