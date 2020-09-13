@@ -1,4 +1,4 @@
-## Prof. Matthias Hanauske (Frankfurt Univ.) 
+## Dr. Matthias Hanauske (Frankfurt Univ.) 
 
 ### Date/Time: 22nd September (Tuesday), 2020, 3:30 pm IST
 
