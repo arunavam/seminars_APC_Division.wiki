@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-09-15: [The permanent ellipticity of a millisecond pulsar](https://github.com/arunavam/seminars_APC_Division/wiki/Hypermassive-Supramassive-hybrid-stars-as-neutron-star-merger-remnants) by Prof. Sudip Bhattacharyya (TIFR, Mumbai)
+### 2020-09-15: [Hypermassive/Supramassive hybrid stars as neutron star merger remnants](https://github.com/arunavam/seminars_APC_Division/wiki/Hypermassive-Supramassive-hybrid-stars-as-neutron-star-merger-remnants) by Prof. Sudip Bhattacharyya (TIFR, Mumbai)
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
