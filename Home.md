@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-09-15: [Hypermassive/Supramassive hybrid stars as neutron star merger remnants](https://github.com/arunavam/seminars_APC_Division/wiki/Hypermassive-Supramassive-hybrid-stars-as-neutron-star-merger-remnants) by Prof. Sudip Bhattacharyya (TIFR, Mumbai)
+### 2020-09-22: [Hypermassive/Supramassive hybrid stars as neutron star merger remnants](https://github.com/arunavam/seminars_APC_Division/wiki/Hypermassive-Supramassive-hybrid-stars-as-neutron-star-merger-remnants) by Dr. Matthias Hanauske (Frankfurt Univ.)
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
