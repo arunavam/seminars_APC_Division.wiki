@@ -27,6 +27,7 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 | 2020-09-29 | Tomislav Terzic | Univ of Rijeka, Croatia | Lorentz Invariance Violation |
 | 2020-10-07 | Payel Mukhopadhyay | Stanford Univ. | Neutrinos |
 | 2020-10-15 | Badri Krishnan | MPI, Hannover | TBA |
+| 2020-11-03 | Joel Sander | University of South Dakota | SuperCDMS Expt. |
 | 2020-11-10 | Martin Hendry | Univ. of Glasgow | TBA |
 | 2020-11-24 | Francesca Calore | Annecey, France | Indirect Dark Matter Detection |
 
