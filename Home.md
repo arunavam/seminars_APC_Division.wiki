@@ -28,6 +28,7 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 | 2020-10-07 | Payel Mukhopadhyay | Stanford Univ. | Neutrinos |
 | 2020-10-15 | Badri Krishnan | MPI, Hannover | TBA |
 | 2020-11-10 | Martin Hendry | Univ. of Glasgow | TBA |
+| 2020-11-24 | Francesca Calore | Annecey, France | Indirect Dark Matter Detection |
 
 ## A list of potential speakers for upcoming events with tentative timings 
 
