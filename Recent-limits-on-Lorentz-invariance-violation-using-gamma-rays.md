@@ -1,6 +1,6 @@
 # Speaker : Tomislav Terzic (Univ of Rijeka, Croatia)
 
-## Date/Time: 22nd September (Tuesday), 2020, 3:30 pm IST
+## Date/Time: 29 September (Tuesday), 2020, 3:30 pm IST
 
 ## Abstract: 
 
