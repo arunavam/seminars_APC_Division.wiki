@@ -51,3 +51,5 @@ matter or neutrino physics](https://github.com/arunavam/seminars_APCdivision/wik
 6. 2020-09-15: Sudip Bhattacharyya on [The permanent ellipticity of a millisecond pulsar](https://github.com/arunavam/seminars_APC_Division/wiki/The-permanent-ellipticity-of-a-millisecond-pulsar)
 
 7. 2020-09-22: Matthias Hanauske on [Hypermassive Supramassive hybrid stars as neutron star merger remnants](https://github.com/arunavam/seminars_APC_Division/wiki/Hypermassive-Supramassive-hybrid-stars-as-neutron-star-merger-remnants)
+
+8. 2020-09-29: Tomislav Terzic on [Recent limits on Lorentz invariance violation using gamma rays](https://github.com/arunavam/seminars_APC_Division/wiki/Recent-limits-on-Lorentz-invariance-violation-using-gamma-rays) 
