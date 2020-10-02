@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-09-29: Tomislav Terzic on [Recent limits on Lorentz invariance violation using gamma rays](https://github.com/arunavam/seminars_APC_Division/wiki/Recent-limits-on-Lorentz-invariance-violation-using-gamma-rays) 
+### 2020-10-07: Payel Mukhopadhyay on [Underground probes of supernova mechanism](https://github.com/arunavam/seminars_APC_Division/wiki/Underground-probes-of-supernova-mechanism) 
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
