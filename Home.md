@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-10-15: Badri Krishnan on [Black hole ringdown spectroscopy and higher overtones](https://github.com/arunavam/seminars_APC_Division/wiki/Black-hole-ringdown-spectroscopy-and-higher-overtones) 
+### 2020-10-15: A special SINP colloquium Badri Krishnan on [Black hole ringdown spectroscopy and higher overtones](https://github.com/arunavam/seminars_APC_Division/wiki/Black-hole-ringdown-spectroscopy-and-higher-overtones) 
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
