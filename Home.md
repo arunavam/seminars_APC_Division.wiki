@@ -55,3 +55,5 @@ matter or neutrino physics](https://github.com/arunavam/seminars_APCdivision/wik
 8. 2020-09-29: Tomislav Terzic on [Recent limits on Lorentz invariance violation using gamma rays](https://github.com/arunavam/seminars_APC_Division/wiki/Recent-limits-on-Lorentz-invariance-violation-using-gamma-rays) 
 
 9. 2020-10-07: Payel Mukhopadhyay on [Underground probes of supernova mechanism](https://github.com/arunavam/seminars_APC_Division/wiki/Underground-probes-of-supernova-mechanism)
+
+10. 2020-10-15: Badri Krishnan on [Black hole ringdown spectroscopy and higher overtones](https://github.com/arunavam/seminars_APC_Division/wiki/Black-hole-ringdown-spectroscopy-and-higher-overtones) 
