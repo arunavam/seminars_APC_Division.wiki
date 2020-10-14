@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-10-07: Payel Mukhopadhyay on [Underground probes of supernova mechanism](https://github.com/arunavam/seminars_APC_Division/wiki/Underground-probes-of-supernova-mechanism) 
+### 2020-10-15: Badri Krishnan on [Black hole ringdown spectroscopy and higher overtones](https://github.com/arunavam/seminars_APC_Division/wiki/Black-hole-ringdown-spectroscopy-and-higher-overtones) 
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
