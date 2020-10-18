@@ -30,6 +30,9 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 | 2020-11-03 | Joel Sander | University of South Dakota | SuperCDMS Expt. |
 | 2020-11-10 | Martin Hendry | Univ. of Glasgow | TBA |
 | 2020-11-24 | Francesca Calore | Annecey, France | Indirect Dark Matter Detection |
+| 2020-12-01 | Basudeb DasGupta | TIFR, Mumbai | Supernova neutrinos |
+| 2020-12-08 | Poonam Chandra | NCRA-TIFR | TBA |
+
 
 ## A list of potential speakers for upcoming events with tentative timings 
 
