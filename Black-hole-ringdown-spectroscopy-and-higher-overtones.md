@@ -1,4 +1,4 @@
-## Speaker : Badri Krishnan (AEI, Hannover)
+## Speaker: Badri Krishnan (AEI, Hannover)
 
 ## Date/Time: 15 October (Thursday), 2020, 3:30 pm IST
 
