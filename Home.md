@@ -32,6 +32,7 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 | 2020-11-24 | Francesca Calore | Annecey, France | Indirect Dark Matter Detection |
 | 2020-12-01 | Basudeb DasGupta | TIFR, Mumbai | Supernova neutrinos |
 | 2020-12-08 | Poonam Chandra | NCRA-TIFR | TBA |
+| 2020-12-15 | Elisa Bernardini | ? | TBA |
 
 
 ## A list of potential speakers for upcoming events with tentative timings 
