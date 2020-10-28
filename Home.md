@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-10-15: A special SINP colloquium by Badri Krishnan on [Black hole ringdown spectroscopy and higher overtones](https://github.com/arunavam/seminars_APC_Division/wiki/Black-hole-ringdown-spectroscopy-and-higher-overtones) 
+### 2020-11-03: Joel Sander on [SuperCDMS Status and Rare Event Searches](https://github.com/arunavam/seminars_APC_Division/wiki/SuperCDMS-Status-and-Rare-Event-Searches)  
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
