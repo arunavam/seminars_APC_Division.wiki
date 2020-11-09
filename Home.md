@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-11-03: Joel Sander on [SuperCDMS Status and Rare Event Searches](https://github.com/arunavam/seminars_APC_Division/wiki/SuperCDMS-Status-and-Rare-Event-Searches)  
+### 2020-11-10: Martin Hendry on [SuperCDMS Status and Rare Event Searches](https://github.com/arunavam/seminars_APC_Division/wiki/SuperCDMS-Status-and-Rare-Event-Searches)  
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
@@ -28,7 +28,7 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 | 2020-10-07 | Payel Mukhopadhyay | Stanford Univ. | Neutrinos |
 | 2020-10-15 | Badri Krishnan | MPI, Hannover | GW from Black Holes |
 | 2020-11-03 | Joel Sander | University of South Dakota | SuperCDMS Expt. |
-| 2020-11-10 | Martin Hendry | Univ. of Glasgow | TBA |
+| 2020-11-10 | Martin Hendry | Univ. of Glasgow | GW for cosmology & Relativity |
 | 2020-11-24 | Francesca Calore | Annecey, France | Indirect Dark Matter Detection |
 | 2020-12-01 | Basudeb DasGupta | TIFR, Mumbai | Supernova neutrinos |
 | 2020-12-08 | Poonam Chandra | NCRA-TIFR | TBA |
