@@ -37,7 +37,7 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 
 ## A list of potential speakers for upcoming events with tentative timings 
 
-1. **Reinhard Prix**, AEI Hannover, broad topic: Continuous gravitational waves, _possibly in fall 2020_. 
+1. **Reinhard Prix**, AEI Hannover, broad topic: Continuous gravitational waves, _possibly in the near future_. 
 
 ## Title and abstract of the seminars 
 
