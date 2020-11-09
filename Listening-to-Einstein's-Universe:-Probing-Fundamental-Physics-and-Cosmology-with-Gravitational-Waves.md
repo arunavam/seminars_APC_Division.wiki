@@ -17,3 +17,7 @@ and expands to include the KAGRA and LIGO India detectors.
 In this seminar, join Martin Hendry as he takes a whistle-stop tour through the first five years of gravitational-wave astronomy, highlighting
 the impressive range of scientific discoveries to date, the remarkable technology that has made these discoveries possible, and the extremely
 bright future for this new field over the next decade.
+
+## A poster for this colloquium is available here: 
+
+![Martin_talk_poster](https://user-images.githubusercontent.com/21688407/98556697-554fdc00-22c9-11eb-90a5-011e061ecba4.jpg)
