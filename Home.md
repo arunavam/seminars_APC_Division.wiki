@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-11-10: Martin Hendry on [SuperCDMS Status and Rare Event Searches](https://github.com/arunavam/seminars_APC_Division/wiki/SuperCDMS-Status-and-Rare-Event-Searches)  
+### 2020-11-10: Martin Hendry on [Listening to Einstein's Universe: Probing Fundamental Physics and Cosmology with Gravitational Waves](https://github.com/arunavam/seminars_APC_Division/wiki/Listening-to-Einstein's-Universe:-Probing-Fundamental-Physics-and-Cosmology-with-Gravitational-Waves)  
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
