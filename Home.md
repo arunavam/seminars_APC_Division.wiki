@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-11-10: Martin Hendry on [Listening to Einstein's Universe: Probing Fundamental Physics and Cosmology with Gravitational Waves](https://github.com/arunavam/seminars_APC_Division/wiki/Listening-to-Einstein's-Universe:-Probing-Fundamental-Physics-and-Cosmology-with-Gravitational-Waves)  
+### 2020-11-10: Martin Hendry on [Listening to Einstein's Universe: Probing Fundamental Physics and Cosmology with Gravitational Waves](https://github.com/arunavam/seminars_APC_Division/wiki/Listening-to-Einstein's-Universe:-Probing-Fundamental-Physics-and-Cosmology-with-Gravitational-Waves) 
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
@@ -63,3 +63,5 @@ matter or neutrino physics](https://github.com/arunavam/seminars_APCdivision/wik
 10. 2020-10-15: Badri Krishnan on [Black hole ringdown spectroscopy and higher overtones](https://github.com/arunavam/seminars_APC_Division/wiki/Black-hole-ringdown-spectroscopy-and-higher-overtones) 
 
 11. 2020-11-03: Joel Sander on [SuperCDMS Status and Rare Event Searches](https://github.com/arunavam/seminars_APC_Division/wiki/SuperCDMS-Status-and-Rare-Event-Searches) 
+
+12. 2020-11-10: Martin Hendry on [Listening to Einstein's Universe: Probing Fundamental Physics and Cosmology with Gravitational Waves](https://github.com/arunavam/seminars_APC_Division/wiki/Listening-to-Einstein's-Universe:-Probing-Fundamental-Physics-and-Cosmology-with-Gravitational-Waves) 
