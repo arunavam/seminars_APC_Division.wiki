@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-11-10: Martin Hendry on [Listening to Einstein's Universe: Probing Fundamental Physics and Cosmology with Gravitational Waves](https://github.com/arunavam/seminars_APC_Division/wiki/Listening-to-Einstein's-Universe:-Probing-Fundamental-Physics-and-Cosmology-with-Gravitational-Waves) 
+### 2020-11-10: Francesca Calore on [Unveiling the origin of high energy gamma rays: the case of the Fermi GeV excess](https://github.com/arunavam/seminars_APC_Division/wiki/Unveiling-the-origin-of-high-energy-gamma-rays:-the-case-of-the-Fermi-GeV-excess) 
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
