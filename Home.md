@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-11-24: Francesca Calore on [Unveiling the origin of high energy gamma rays: the case of the Fermi GeV excess](https://github.com/arunavam/seminars_APC_Division/wiki/Unveiling-the-origin-of-high-energy-gamma-rays:-the-case-of-the-Fermi-GeV-excess) 
+### 2020-12-01: Basudeb DasGupta on [The Unravelling of Flavor Coherence](https://github.com/arunavam/seminars_APC_Division/wiki/The-Unravelling-of-Flavor-Coherence) 
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
