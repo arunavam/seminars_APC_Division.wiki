@@ -67,3 +67,5 @@ matter or neutrino physics](https://github.com/arunavam/seminars_APCdivision/wik
 12. 2020-11-10: Martin Hendry on [Listening to Einstein's Universe: Probing Fundamental Physics and Cosmology with Gravitational Waves](https://github.com/arunavam/seminars_APC_Division/wiki/Listening-to-Einstein's-Universe:-Probing-Fundamental-Physics-and-Cosmology-with-Gravitational-Waves) 
 
 13. 2020-11-24: Francesca Calore on [Unveiling the origin of high energy gamma rays: the case of the Fermi GeV excess](https://github.com/arunavam/seminars_APC_Division/wiki/Unveiling-the-origin-of-high-energy-gamma-rays:-the-case-of-the-Fermi-GeV-excess) 
+
+14. 2020-12-01: Basudeb DasGupta on [The Unravelling of Flavor Coherence](https://github.com/arunavam/seminars_APC_Division/wiki/The-Unravelling-of-Flavor-Coherence) 
