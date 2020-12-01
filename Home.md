@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-12-01: Basudeb DasGupta on [The Unravelling of Flavor Coherence](https://github.com/arunavam/seminars_APC_Division/wiki/The-Unravelling-of-Flavor-Coherence) 
+### 2020-12-08: Poonam Chandra on [It's a bumpy ride: Retracing the story of demise of massive stars](https://github.com/arunavam/seminars_APC_Division/wiki/It's-a-bumpy-ride:-Retracing-the-story-of-demise-of-massive-stars) 
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
