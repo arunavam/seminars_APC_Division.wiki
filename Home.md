@@ -69,3 +69,5 @@ matter or neutrino physics](https://github.com/arunavam/seminars_APCdivision/wik
 13. 2020-11-24: Francesca Calore on [Unveiling the origin of high energy gamma rays: the case of the Fermi GeV excess](https://github.com/arunavam/seminars_APC_Division/wiki/Unveiling-the-origin-of-high-energy-gamma-rays:-the-case-of-the-Fermi-GeV-excess) 
 
 14. 2020-12-01: Basudeb DasGupta on [The Unravelling of Flavor Coherence](https://github.com/arunavam/seminars_APC_Division/wiki/The-Unravelling-of-Flavor-Coherence) 
+
+15. 2020-12-08: Poonam Chandra on [It's a bumpy ride: Retracing the story of demise of massive stars](https://github.com/arunavam/seminars_APC_Division/wiki/Title:-It's-a-bumpy-ride:-Retracing-the-story-of-demise-of-massive-stars)
