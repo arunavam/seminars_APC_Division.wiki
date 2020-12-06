@@ -2,7 +2,8 @@
 
 ## Date/Time: 8 December 2020 (Tuesday) 3:30 PM IST
 
-## Abstract: Massive stars end their lives as one of the most exotic
+## Abstract: 
+Massive stars end their lives as one of the most exotic
 explosions in the cosmos, i.e. supernovae. There are various kinds of
 supernovae based on the diverse evolution of the progenitor stars. However,
 mapping the various kinds of supernovae to their progenitors is a big
@@ -23,8 +24,7 @@ nucleosynthesis stages. We show that radio observations remain the best
 probe to investigate progenitor stars in their last stages leading to
 supernovae.
 
-Short biography:
-
+### Short biography:
 Poonam is an Astrophysicist currently working at the National Centre for
 Radio Astrophysics of Tata Institute of Fundamental Research as an
 Associate Professor. She did her Masters from Aligarh Muslim University.
