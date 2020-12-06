@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-12-08: Poonam Chandra on [It's a bumpy ride: Retracing the story of demise of massive stars](https://github.com/arunavam/seminars_APC_Division/wiki/It's-a-bumpy-ride:-Retracing-the-story-of-demise-of-massive-stars) 
+### Poonam Chandra on [It's a bumpy ride: Retracing the story of demise of massive stars](https://github.com/arunavam/seminars_APC_Division/wiki/Title:-It's-a-bumpy-ride:-Retracing-the-story-of-demise-of-massive-stars) 
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
