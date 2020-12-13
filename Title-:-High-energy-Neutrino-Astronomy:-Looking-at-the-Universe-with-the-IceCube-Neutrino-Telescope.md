@@ -16,8 +16,7 @@ effectively works as a time machine. Since the CSM interaction mainly
 manifests in radio and X-ray bands, they provide a unique input to unravel
 the progenitor stars of supernovae. In this talk, I present the study of
 some supernovae from sub-GHz frequencies (using GMRT) upto X-ray energies.
- Our
-study emphasises the importance of sub-GHz frequencies, which allow us to
+Our study emphasises the importance of sub-GHz frequencies, which allow us to
 observe these explosions for several years to decades. Thus, our  late time
 observations allow us to probe the conditions of the star in it's early
 nucleosynthesis stages. We show that radio observations remain the best
