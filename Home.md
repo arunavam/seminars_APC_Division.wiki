@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### Poonam Chandra on [It's a bumpy ride: Retracing the story of demise of massive stars](https://github.com/arunavam/seminars_APC_Division/wiki/Title:-It's-a-bumpy-ride:-Retracing-the-story-of-demise-of-massive-stars) 
+### 2020-12-15: Elisa Bernardini on [High energy Neutrino Astronomy: Looking at the Universe with the IceCube Neutrino Telescope](https://github.com/arunavam/seminars_APC_Division/wiki/Title-:-High-energy-Neutrino-Astronomy:-Looking-at-the-Universe-with-the-IceCube-Neutrino-Telescope)
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
@@ -31,8 +31,8 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 | 2020-11-10 | Martin Hendry | Univ. of Glasgow | GW for cosmology & Relativity |
 | 2020-11-24 | Francesca Calore | Annecey, France | Indirect Dark Matter Detection |
 | 2020-12-01 | Basudeb DasGupta | TIFR, Mumbai | Supernova neutrinos |
-| 2020-12-08 | Poonam Chandra | NCRA-TIFR | TBA |
-| 2020-12-15 | Elisa Bernardini | ? | TBA |
+| 2020-12-08 | Poonam Chandra | NCRA-TIFR | Supernova |
+| 2020-12-15 | Elisa Bernardini | University of Padova, Italy | Multi-messenger/neutrino |
 
 
 ## A list of potential speakers for upcoming events with tentative timings 
