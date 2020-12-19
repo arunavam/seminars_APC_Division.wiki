@@ -72,4 +72,6 @@ matter or neutrino physics](https://github.com/arunavam/seminars_APCdivision/wik
 
 15. 2020-12-08: Poonam Chandra on [It's a bumpy ride: Retracing the story of demise of massive stars](https://github.com/arunavam/seminars_APC_Division/wiki/Title:-It's-a-bumpy-ride:-Retracing-the-story-of-demise-of-massive-stars)
 
-16. 2020-12-15: Elisa Bernardini on [High energy Neutrino Astronomy: Looking at the Universe with the IceCube Neutrino Telescope](https://github.com/arunavam/seminars_APC_Division/wiki/Title-:-High-energy-Neutrino-Astronomy:-Looking-at-the-Universe-with-the-IceCube-Neutrino-Telescope)
+16. 2020-12-15: Elisa Bernardini on [High energy Neutrino Astronomy: Looking at the Universe with the IceCube Neutrino Telescope](https://github.com/arunavam/seminars_APC_Division/wiki/Title-:-High-energy-Neutrino-Astronomy:-Looking-at-the-Universe-with-the-IceCube-Neutrino-Telescope) 
+
+16. 2020-12-22: Sk Minhajur Rahaman on [Two stream Langmuir mode instability in pulsar magnetosphere](https://github.com/arunavam/seminars_APC_Division/wiki/Two-stream-Langmuir-mode-instability-in-pulsar-magnetosphere) 
