@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-12-15: Elisa Bernardini on [High energy Neutrino Astronomy: Looking at the Universe with the IceCube Neutrino Telescope](https://github.com/arunavam/seminars_APC_Division/wiki/Title-:-High-energy-Neutrino-Astronomy:-Looking-at-the-Universe-with-the-IceCube-Neutrino-Telescope)
+### 2020-12-22: Sk Minhajur Rahaman on [Two stream Langmuir mode instability in pulsar magnetosphere](https://github.com/arunavam/seminars_APC_Division/wiki/Two-stream-Langmuir-mode-instability-in-pulsar-magnetosphere) 
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
@@ -33,6 +33,7 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 | 2020-12-01 | Basudeb DasGupta | TIFR, Mumbai | Supernova neutrinos |
 | 2020-12-08 | Poonam Chandra | NCRA-TIFR | Supernova |
 | 2020-12-15 | Elisa Bernardini | University of Padova, Italy | Multi-messenger/neutrino |
+| 2020-12-22 | Sk Minhajur Rahaman | NCRA-TIFR, Pune | Pulsar astronomy |
 
 
 ## A list of potential speakers for upcoming events with tentative timings 
