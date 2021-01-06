@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2020-12-22: Sk Minhajur Rahaman on [Two stream Langmuir mode instability in pulsar magnetosphere](https://github.com/arunavam/seminars_APC_Division/wiki/Two-stream-Langmuir-mode-instability-in-pulsar-magnetosphere) 
+### 2020-12-22: Dimple Chouhan on [A Sensitive Water Assay Technique and Radon Emanation System at SNOLAB](https://github.com/arunavam/seminars_APC_Division/wiki/A-Sensitive-Water-Assay-Technique-and-Radon-Emanation-System-at-SNOLAB) 
 
 ## Usual Day/Time 
 ### (This is tentative, please see the web-page for specific events.) 
