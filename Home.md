@@ -7,9 +7,9 @@
 ### 2021-01-15: Dimple Chouhan on [A Sensitive Water Assay Technique and Radon Emanation System at SNOLAB](https://github.com/arunavam/seminars_APC_Division/wiki/A-Sensitive-Water-Assay-Technique-and-Radon-Emanation-System-at-SNOLAB) 
 
 ## Usual Day/Time:
-### Friday afternoon (This is tentative, please see the web-page for specific events.) 
+### (This is tentative, please see the web-page for specific events.) 
 
-Our usual time to hold this weekly seminar/colloquium is on ****Tuesday, in the afternoon in Indian Standard Time (around noon in GMT)****. However, we try to keep the time slot somewhat flexible to accommodate constraints from speakers from different time-zones. 
+Our usual time to hold this weekly seminar/colloquium is on ****Friday, in the afternoon in Indian Standard Time (around noon in GMT)****. However, we try to keep the time slot somewhat flexible to accommodate constraints from speakers from different time-zones. 
 
 You can access here [a time converter](https://www.thetimezoneconverter.com) for other time-zones world-wide. 
 
@@ -76,3 +76,5 @@ matter or neutrino physics](https://github.com/arunavam/seminars_APCdivision/wik
 16. 2020-12-15: Elisa Bernardini on [High energy Neutrino Astronomy: Looking at the Universe with the IceCube Neutrino Telescope](https://github.com/arunavam/seminars_APC_Division/wiki/Title-:-High-energy-Neutrino-Astronomy:-Looking-at-the-Universe-with-the-IceCube-Neutrino-Telescope) 
 
 16. 2020-12-22: Sk Minhajur Rahaman on [Two stream Langmuir mode instability in pulsar magnetosphere](https://github.com/arunavam/seminars_APC_Division/wiki/Two-stream-Langmuir-mode-instability-in-pulsar-magnetosphere) 
+
+17. 2021-01-15: Dimple Chouhan on [A Sensitive Water Assay Technique and Radon Emanation System at SNOLAB](https://github.com/arunavam/seminars_APC_Division/wiki/A-Sensitive-Water-Assay-Technique-and-Radon-Emanation-System-at-SNOLAB) 
