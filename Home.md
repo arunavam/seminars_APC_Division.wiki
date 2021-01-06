@@ -6,8 +6,8 @@
 
 ### 2021-01-15: Dimple Chouhan on [A Sensitive Water Assay Technique and Radon Emanation System at SNOLAB](https://github.com/arunavam/seminars_APC_Division/wiki/A-Sensitive-Water-Assay-Technique-and-Radon-Emanation-System-at-SNOLAB) 
 
-## Usual Day/Time 
-### (This is tentative, please see the web-page for specific events.) 
+## Usual Day/Time:
+### Friday afternoon (This is tentative, please see the web-page for specific events.) 
 
 Our usual time to hold this weekly seminar/colloquium is on ****Tuesday, in the afternoon in Indian Standard Time (around noon in GMT)****. However, we try to keep the time slot somewhat flexible to accommodate constraints from speakers from different time-zones. 
 
