@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2021-01-15: Dimple Chouhan on [A Sensitive Water Assay Technique and Radon Emanation System at SNOLAB](https://github.com/arunavam/seminars_APC_Division/wiki/A-Sensitive-Water-Assay-Technique-and-Radon-Emanation-System-at-SNOLAB) 
+### 2021-01-22: Jagdish C. Joshi on [Cosmic Ray Transport in our Galaxy and Starburst Galaxies and Secondary Emission](https://github.com/arunavam/seminars_APC_Division/wiki/Cosmic-Ray-Transport-in-our-Galaxy-and-Starburst-Galaxies-and-Secondary-Emission)
 
 ## Usual Day/Time:
 ### (This is tentative, please see the web-page for specific events.) 
