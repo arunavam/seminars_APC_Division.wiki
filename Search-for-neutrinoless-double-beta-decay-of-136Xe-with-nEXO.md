@@ -1,4 +1,4 @@
-## Speaker: Jacques Farine (SNO, Canada)
+## Speaker: Jacques Farine (Laurentian University, Sudbury, Canada)
 
 ## Date/Time: 26th February 2021 (Friday) 5 pm IST / 6:30 am ET
 
