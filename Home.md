@@ -6,7 +6,7 @@
 
 ### 2021-03-05: Abhirup Ghosh on [Einstein's legacy: Songs from the stellar graveyard](https://github.com/arunavam/seminars_APC_Division/wiki/Einstein's-legacy:-Songs-from-the-stellar-graveyard) 
 
-## Usual Day/Time:
+## Usual Day/Time: Friday at 2:30 PM IST
 ### (This is tentative, please see the web-page for specific events.) 
 
 Our usual time to hold this weekly seminar/colloquium is on ****Friday, in the afternoon in Indian Standard Time (around noon in GMT)****. However, we try to keep the time slot somewhat flexible to accommodate constraints from speakers from different time-zones. 
