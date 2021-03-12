@@ -85,4 +85,7 @@ matter or neutrino physics](https://github.com/arunavam/seminars_APCdivision/wik
 
 20. 2021-02-26: Jacques Farine on [Search for neutrinoless double beta decay of 136Xe with nEXO](https://github.com/arunavam/seminars_APC_Division/wiki/Search-for-neutrinoless-double-beta-decay-of-136Xe-with-nEXO)
 
-21. 2021-03-05: Abhirup Ghosh on [Einstein's legacy: Songs from the stellar graveyard](https://github.com/arunavam/seminars_APC_Division/wiki/Einstein's-legacy:-Songs-from-the-stellar-graveyard)
+21. 2021-03-05: Abhirup Ghosh on [Einstein's legacy: Songs from the stellar graveyard](https://github.com/arunavam/seminars_APC_Division/wiki/Einstein's-legacy:-Songs-from-the-stellar-graveyard) 
+
+22. 2021-03-12: Achamveedu Gopakumar on [OJ 287: Potential Rosetta stone for the nascent multi messenger nano Hz GW astronomy
+EditNew Page](https://github.com/arunavam/seminars_APC_Division/wiki/OJ-287:-Potential-Rosetta-stone-for-the-nascent-multi-messenger-nano-Hz-GW-astronomy) 
