@@ -4,7 +4,7 @@
 
 ## The Next Upcoming Presentation 
 
-### 2021-03-05: Abhirup Ghosh on [Einstein's legacy: Songs from the stellar graveyard](https://github.com/arunavam/seminars_APC_Division/wiki/Einstein's-legacy:-Songs-from-the-stellar-graveyard) 
+### 2021-03-12: Achamveedu Gopakumar on [OJ 287: Potential Rosetta stone for the nascent multi messenger nano Hz GW astronomy](https://github.com/arunavam/seminars_APC_Division/wiki/OJ-287:-Potential-Rosetta-stone-for-the-nascent-multi-messenger-nano-Hz-GW-astronomy) 
 
 ## Usual Day/Time: Friday at 2:30 PM IST
 ### (This is tentative, please see the web-page for specific events.) 
