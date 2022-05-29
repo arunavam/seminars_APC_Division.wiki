@@ -1,4 +1,4 @@
-## Speaker: Jacques Farine (Laurentian University, Sudbury, Canada)
+## Speaker: Ranjan Laha (IISc, Bangalore)
 
 ## Date/Time: 12th February 2021 (Friday) 2:30 PM IST
 
