@@ -5,7 +5,8 @@
 ## The Next Upcoming Presentation 
 
 ### We will soon resume our weekly seminars! 
- 
+
+<style>H2{color:DarkOrange;}</style>
 
 ## Usual Day/Time: Friday at 2:30 PM IST
 ### (This is tentative, please see the web-page for specific events.) 
