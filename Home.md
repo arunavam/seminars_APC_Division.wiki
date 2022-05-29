@@ -34,6 +34,10 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 | 2020-12-08 | Poonam Chandra | NCRA-TIFR | Supernova |
 | 2020-12-15 | Elisa Bernardini | University of Padova, Italy | Multi-messenger/neutrino |
 | 2020-12-22 | Sk Minhajur Rahaman | NCRA-TIFR, Pune | Pulsar astronomy |
+| 2020-12-22 | Sk Minhajur Rahaman | NCRA-TIFR, Pune | Pulsar astronomy |
+| 2020-12-22 | Sk Minhajur Rahaman | NCRA-TIFR, Pune | Pulsar astronomy |
+| 2020-12-22 | Sk Minhajur Rahaman | NCRA-TIFR, Pune | Pulsar astronomy |
+| 2020-12-22 | Sk Minhajur Rahaman | NCRA-TIFR, Pune | Pulsar astronomy |
 
 
 ## A list of potential speakers for upcoming events with tentative timings 
