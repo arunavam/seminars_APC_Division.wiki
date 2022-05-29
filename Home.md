@@ -34,10 +34,13 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 | 2020-12-08 | Poonam Chandra | NCRA-TIFR | Supernova |
 | 2020-12-15 | Elisa Bernardini | University of Padova, Italy | Multi-messenger/neutrino |
 | 2020-12-22 | Sk Minhajur Rahaman | NCRA-TIFR, Pune | Pulsar astronomy |
-| 2020-12-22 | Sk Minhajur Rahaman | NCRA-TIFR, Pune | Pulsar astronomy |
-| 2020-12-22 | Sk Minhajur Rahaman | NCRA-TIFR, Pune | Pulsar astronomy |
-| 2020-12-22 | Sk Minhajur Rahaman | NCRA-TIFR, Pune | Pulsar astronomy |
-| 2020-12-22 | Sk Minhajur Rahaman | NCRA-TIFR, Pune | Pulsar astronomy |
+| 2021-01-15 | Dimple Chouhan | Staff Scientist, SNOLab | Cosmic rays |
+| 2021-01-22 | Jagdish C. Joshi | Nanjing University | Cosmic rays |
+| 2021-02-12 | Ranjan Laha | IISc, Bangalore | Primordial black holes |
+| 2021-03-05 | Abhirup Ghosh | (AEI), Potsdam, Germany | GW astronomy |
+| 2021-03-12 | Achamveedu Gopakumar | Achamveedu Gopakumar | Pulsar astronomy |
+| 2021-03-19 | Chandrima Ganguly | Wolfson College, University of Cambridge | Alternative cosmologies |
+| 2021-03-26 | Alberto Dominguez | (University Complutense, Madrid) | gamma-ray astronomy |
 
 
 ## A list of potential speakers for upcoming events with tentative timings 
