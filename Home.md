@@ -5,7 +5,7 @@
 ## The Next Upcoming Presentation 
 
 ```diff
-! We will resume our weekly seminars soon! 
+! *** We will resume our weekly seminars soon *** ! 
 ```
 
 ## Usual Day/Time: Friday at 2:30 PM IST
