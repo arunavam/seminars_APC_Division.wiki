@@ -43,7 +43,7 @@ You can access here [a time converter](https://www.thetimezoneconverter.com) for
 | 2021-03-12 | Achamveedu Gopakumar | Achamveedu Gopakumar | Pulsar astronomy |
 | 2021-03-19 | Chandrima Ganguly | Wolfson College, University of Cambridge | Alternative cosmologies |
 | 2021-03-26 | Alberto Dominguez | (University Complutense, Madrid) | gamma-ray astronomy |
-
+| 2021-05-28 | Mohd Rameez | TIFR, Mumbai | Cosmology |
 
 ## A list of potential speakers for upcoming events with tentative timings 
 
