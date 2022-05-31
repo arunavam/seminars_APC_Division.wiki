@@ -102,3 +102,5 @@ EditNew Page](https://github.com/arunavam/seminars_APC_Division/wiki/OJ-287:-Pot
 23. 2021-03-19: Chandrima Ganguly on [Mixmasters that bounce](https://github.com/arunavam/seminars_APC_Division/wiki/Mixmasters-that-bounce) 
 
 24. 2021-03-26: Alberto Dominguez on [Galaxy evolution and cosmology using gamma rays observed with Fermi LAT](https://github.com/arunavam/seminars_APC_Division/wiki/Galaxy-evolution-and-cosmology-using-gamma-rays-observed-with-Fermi-LAT) 
+
+25. 2021-05-28: Mohd Rameez on [The Cosmological principle and a frame that does not exist](https://github.com/arunavam/seminars_APC_Division/wiki/The-Cosmological-principle-and-a-frame-that-does-not-exist) 
